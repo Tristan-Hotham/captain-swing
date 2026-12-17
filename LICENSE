@@ -22,11 +22,15 @@ SOFTWARE.
 
 This licence covers the code in code/, release/, reddit/ and the page scripts.
 
-The data in data/ and the text of the page are released under the Creative
+My own contributions to the analysis and text are released under the Creative
 Commons Attribution 4.0 International licence (CC BY 4.0,
 https://creativecommons.org/licenses/by/4.0/). They are derived from the
 replication data of Caprettini, B. and Voth, H.-J. 2020, "Rage against the
 Machines: Labor-Saving Technology and Unrest in Industrializing England",
 American Economic Review: Insights 2 (3), https://doi.org/10.1257/aeri.20190385,
-data at https://doi.org/10.3886/E117044V1, also CC BY 4.0. When reusing the
+data at https://doi.org/10.3886/E117044V1. When reusing the
 data, please credit both Caprettini and Voth and this project.
+
+Third-party material
+
+Credit Bruno Caprettini and Hans-Joachim Voth for the parish data. The study originally recorded CC BY 4.0 for their deposit. I could not independently confirm the V1 licence or any exceptions for third-party material. Check the deposit before redistributing the parish files. Replication data, version 1 — https://doi.org/10.3886/E117044V1

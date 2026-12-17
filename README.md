@@ -10,7 +10,7 @@ This repository holds the interactive page, the derived data and the analysis co
 
 ## Credit first
 
-All underlying data come from **Caprettini, Bruno, and Hans-Joachim Voth. 2020. "Rage against the Machines: Labor-Saving Technology and Unrest in Industrializing England." *American Economic Review: Insights* 2 (3): 305 to 320. https://doi.org/10.1257/aeri.20190385**, replication package https://doi.org/10.3886/E117044V1 (openICPSR, CC BY 4.0). Their riot counts come from Holland (ed.) 2005, *Swing Unmasked*. Their causal results (including the heavy-soil instrumental-variable estimate) are theirs; I only reproduce them as a check. The maps, cross-tabulations, neighbour comparisons, gradients, simple models and the rest of the descriptive analysis here are mine.
+All underlying data come from **Caprettini, Bruno, and Hans-Joachim Voth. 2020. "Rage against the Machines: Labor-Saving Technology and Unrest in Industrializing England." *American Economic Review: Insights* 2 (3): 305 to 320. https://doi.org/10.1257/aeri.20190385**, replication package https://doi.org/10.3886/E117044V1 (openICPSR V1). Their riot counts come from Holland (ed.) 2005, *Swing Unmasked*. Their causal results (including the heavy-soil instrumental-variable estimate) are theirs; I only reproduce them as a check. The maps, cross-tabulations, neighbour comparisons, gradients, simple models and the rest of the descriptive analysis here are mine.
 
 ## Headline results
 
@@ -43,11 +43,11 @@ Everything is descriptive and associational. The machines are those advertised i
 ## Sources and licences
 
 - Caprettini, B. and Voth, H.-J. 2020. Rage against the Machines: Labor-Saving Technology and Unrest in Industrializing England. *American Economic Review: Insights* 2 (3): 305 to 320. https://doi.org/10.1257/aeri.20190385
-- Caprettini, B. and Voth, H.-J. Replication data, openICPSR project E117044 V1. https://doi.org/10.3886/E117044V1 (CC BY 4.0). See their documentation for the original sources: Holland (2005) *Swing Unmasked*; British Newspaper Archive; General Views of Agriculture; Poor Law Report of 1834; Gonner (1912); 1801 census; corn returns; 1851 parish boundaries.
+- Caprettini, B. and Voth, H.-J. Replication data, openICPSR project E117044 V1. https://doi.org/10.3886/E117044V1. See their documentation for the original sources: Holland (2005) *Swing Unmasked*; British Newspaper Archive; General Views of Agriculture; Poor Law Report of 1834; Gonner (1912); 1801 census; corn returns; 1851 parish boundaries.
 - Wikipedia, "Swing Riots" and "Threshing machine" (CC BY-SA 4.0), retrieved 28 October 2026, for dates, sentences and the share of farm labour spent threshing.
 - Base map tiles on the page: Esri. Map library: Leaflet.
 
-The derived data and the text are released under CC BY 4.0, as are Caprettini and Voth's data from which they derive; please credit both. Code is MIT (see `LICENSE`).
+My text and original contributions are CC BY 4.0. Source terms apply separately. Code is MIT (see `LICENSE`).
 
 ## Citation
 
@@ -56,3 +56,9 @@ Hotham, T. 2026. *Captain Swing: Did the Riots Follow the Machines? A Parish-Lev
 Please also cite Caprettini and Voth (2020) and their replication data.
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+## Parish data
+
+Credit Bruno Caprettini and Hans-Joachim Voth for the parish data. The study originally recorded CC BY 4.0 for their deposit. I could not independently confirm the V1 licence or any exceptions for third-party material. Check the deposit before redistributing the parish files. [Replication data, version 1](https://doi.org/10.3886/E117044V1).
+
+The Captain Swing and Enclosure Swing tables agree on all 10,699 parish IDs and the ten fields they share. This comparison checks consistency between the two studies. It does not independently validate the original observations.

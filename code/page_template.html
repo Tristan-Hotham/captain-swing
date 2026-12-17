@@ -140,15 +140,16 @@ footer p{margin:0 0 10px}
   <svg class="mark" viewBox="-100 -100 200 200" aria-hidden="true"><g id="heroMark"></g></svg>
   <p class="dek">In 1830 farm labourers across southern and eastern England smashed threshing machines and set ricks alight. Was it the machines, or hunger, wages, enclosure and the poor law? I mapped {{counts.incidents_all|int}} Swing incidents in {{counts.parishes_all|int}} parishes to find out.</p>
 </header>
-<div class="byline">Dr Tristan Hotham, Independent researcher · October 2026 · Data: Caprettini and Voth (2020) replication package, openICPSR, CC BY 4.0</div>
+<div class="byline">Dr Tristan Hotham, Independent researcher · October 2026 · Data: Caprettini and Voth (2020) replication package, openICPSR V1</div>
 
 <!--PROSE-->
 
 <footer>
   <p>Dr Tristan Hotham, researcher on social media, campaigns and politics. Independent researcher. <a href="https://blog.tristanhotham.com/">Blog</a> · Paper: <a href="https://doi.org/10.5281/zenodo.23727133">doi.org/10.5281/zenodo.23727133</a> · <a href="https://github.com/Tristan-Hotham/captain-swing">Data and code</a> · <a href="https://blog.tristanhotham.com/2026/10/28/captain-swing/">Blog post</a></p>
-  <p>Data: Caprettini, B. and Voth, H.-J. 2020, "Rage against the Machines: Labor-Saving Technology and Unrest in Industrializing England", <i>American Economic Review: Insights</i> 2 (3): 305 to 320, <a href="https://doi.org/10.1257/aeri.20190385">doi.org/10.1257/aeri.20190385</a>; replication data <a href="https://doi.org/10.3886/E117044V1">doi.org/10.3886/E117044V1</a> (openICPSR, CC BY 4.0), including riot counts from Holland (ed.) 2005, <i>Swing Unmasked</i>. Context: Wikipedia, "Swing Riots" and "Threshing machine" (CC BY-SA 4.0). Base map tiles © Esri. Map library: Leaflet.</p>
-  <p>The derived data and text on this page are released under CC BY 4.0, with attribution to Caprettini and Voth for the underlying data. Code is MIT.</p>
+  <p>Data: Caprettini, B. and Voth, H.-J. 2020, "Rage against the Machines: Labor-Saving Technology and Unrest in Industrializing England", <i>American Economic Review: Insights</i> 2 (3): 305 to 320, <a href="https://doi.org/10.1257/aeri.20190385">doi.org/10.1257/aeri.20190385</a>; replication data <a href="https://doi.org/10.3886/E117044V1">doi.org/10.3886/E117044V1</a> (openICPSR V1), including riot counts from Holland (ed.) 2005, <i>Swing Unmasked</i>. Context: Wikipedia, "Swing Riots" and "Threshing machine" (CC BY-SA 4.0). Base map tiles © Esri. Map library: Leaflet.</p>
+  <p>My text and original contributions are CC BY 4.0. Source terms apply separately. Code is MIT.</p>
   <p>I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.</p>
+<p><strong>Parish data.</strong> Credit Bruno Caprettini and Hans-Joachim Voth for the parish data. The study originally recorded CC BY 4.0 for their deposit. I could not independently confirm the V1 licence or any exceptions for third-party material. Check the deposit before redistributing the parish files. <a href="https://doi.org/10.3886/E117044V1">Replication data, version 1</a>.</p>
 </footer>
 </div>
 <div class="tip" id="tip"></div>
@@ -221,7 +222,7 @@ const PAR = D.par.map((r, i) => ({ i, lat: r[0], lon: r[1], swing: r[2], attacks
   map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   map.on("focus", () => map.scrollWheelZoom.enable()); map.on("blur", () => map.scrollWheelZoom.disable());
   const tileUrl = () => `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${isDark() ? "World_Dark_Gray_Base" : "World_Light_Gray_Base"}/MapServer/tile/{z}/{y}/{x}`;
-  const tiles = L.tileLayer(tileUrl(), { maxZoom: 16, attribution: "Tiles &copy; Esri · Data: Caprettini and Voth 2020 (CC BY 4.0)" }).addTo(map);
+  const tiles = L.tileLayer(tileUrl(), { maxZoom: 16, attribution: "Tiles &copy; Esri · Data: Caprettini and Voth 2020 (openICPSR V1)" }).addTo(map);
   const rend = L.canvas({ padding: .3, tolerance: 2 });
   const C = {}; const col = v => C[v] || (C[v] = css(v));
   const mix = (a, b, t) => { const h = s => { s = s.replace("#", ""); return [0, 2, 4].map(k => parseInt(s.substr(k, 2), 16)); }; const A = h(a), B = h(b); return "#" + A.map((x, k) => Math.round(x + (B[k] - x) * t).toString(16).padStart(2, "0")).join(""); };
